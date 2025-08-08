@@ -1,6 +1,6 @@
-# ObservationTest
+# iOS26-UIKit-LiquidGlass-Observable
 
-ObservationTest is an iOS project demonstrating the latest features in UIKit and iOS 26, including the new Liquid Glass style `UITabBarController` and `UISearchTab`, UIKit’s new `@Observable` macro, and a debounce implementation using `DispatchWorkItem`.
+This is an iOS project demonstrating the latest features in UIKit and iOS 26, including the new Liquid Glass style `UITabBarController` and `UISearchTab`, UIKit’s new `@Observable` macro, and a debounce implementation using `DispatchWorkItem`.
 
 ## Features
 
