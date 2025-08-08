@@ -40,7 +40,8 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
                     }
                 )
                 
-                // true면 search controller를 활성화하고 cancel 버튼 눌렀을 때 원래 탭으로 돌아감
+                // If true, the search controller is automatically activated.
+                // When the cancel button is clicked, the previous tab is restored.
                 searchTab.automaticallyActivatesSearch = true
                 
                 return searchTab
